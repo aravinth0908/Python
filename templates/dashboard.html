@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attendance Dashboard</title>
+</head>
+<body>
+    <h1>Employees</h1>
+    <ul>
+        {% for emp in employees %}
+            <li>{{ emp.name }} ({{ emp.code }}) - {{ emp.status }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
